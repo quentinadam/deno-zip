@@ -9,6 +9,7 @@
     "url": "git+https://github.com/quentinadam/deno-zip.git"
   },
   "exports": "./src/zip.ts",
+  "sideEffects": false,
   "imports": {
     "@quentinadam/assert": "jsr:@quentinadam/assert@^0.1.18",
     "@quentinadam/ensure": "jsr:@quentinadam/ensure@^0.1.6",
